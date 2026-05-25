@@ -1,0 +1,14 @@
+# Local Environment Configuration (CRITICAL)
+.env
+
+# Python Virtual Environment
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+
+# IDEs and System files
+.vscode/
+.idea/
+.DS_Store
